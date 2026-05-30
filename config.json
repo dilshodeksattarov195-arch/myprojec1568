@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "userpelete",
+        "uuid": 7576576,
+        "checksum": "ejgqso"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
